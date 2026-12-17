@@ -1,10 +1,9 @@
-# plant-ux-discovery-en
+# en.ux.discovery.manufacture
 
 English templates for **UX discovery in plants and production processes**: how to interview operators, map the current and future process, and understand stakeholders before proposing a solution.
 
 By [Consuelo Oyarvide Durán](https://linkedin.com/in/oyarvideconsuelo) · Product Management · Agile · Data · UX · Manufacturing & Tech.
 
-*English version of `descubrimiento-ux-planta-es`.*
 
 | File | When to use it |
 |---|---|
