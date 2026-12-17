@@ -1,6 +1,6 @@
 # en.ux.discovery.manufacture
 
-English templates for **UX discovery in plants and production processes**: how to interview operators, map the current and future process, and understand stakeholders before proposing a solution.
+Templates for **UX discovery in manufacture plants and production processes**: how to interview operators, map the current and future process, and understand stakeholders before proposing a solution.
 
 By [Consuelo Oyarvide Durán](https://linkedin.com/in/oyarvideconsuelo) · Product Management · Agile · Data · UX · Manufacturing & Tech.
 
@@ -21,8 +21,8 @@ flowchart LR
 ```
 
 ## Related
-- [manufacturing-prd-en](https://github.com/OyarvideConsueloScript/manufacturing-prd-en): to turn your findings into a PRD.
-- [product-checklists-en](https://github.com/OyarvideConsueloScript/product-checklists-en): deliverable checklists.
+- [en.ux.discovery.manufacture](https://github.com/OyarvideConsueloScript/en.ux.discovery.manufacture/): to turn your findings into a PRD.
+- [en.checklist.deliverables.pm](https://github.com/OyarvideConsueloScript/en.checklist.deliverables.pm): deliverable checklists.
 
 ## Contributing
 Corrections and new cases are welcome: open an *issue* or a *pull request*. If you share a real case, anonymize the company, people and sensitive data.
