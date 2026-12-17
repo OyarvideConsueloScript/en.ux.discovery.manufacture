@@ -21,7 +21,7 @@ flowchart LR
 ```
 
 ## Related
-- [en.ux.discovery.manufacture](https://github.com/OyarvideConsueloScript/en.ux.discovery.manufacture/): to turn your findings into a PRD.
+- [en.prd.manufacture](https://github.com/OyarvideConsueloScript/en.prd.manufacture): to turn your findings into a PRD.
 - [en.checklist.deliverables.pm](https://github.com/OyarvideConsueloScript/en.checklist.deliverables.pm): deliverable checklists.
 
 ## Contributing
